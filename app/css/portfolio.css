@@ -83,3 +83,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(max-width:850px){.hero-layout{grid-template-columns:1fr 1fr;gap:24px}.site-header{flex-wrap:wrap}.site-navigation{order:3;width:100%;justify-content:flex-start;gap:15px}.site-navigation a{font-size:.84rem}.skills-grid,.education-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.page-section{padding:58px 0}}
 @media(max-width:640px){.hero-layout,.project-grid,.timeline-entry,.contact-section{grid-template-columns:1fr}.hero-layout{padding:38px 0;gap:30px}.profile-panel{display:grid;grid-template-columns:115px 1fr;gap:14px;align-items:center;padding:15px}.profile-image{aspect-ratio:1}.profile-info{margin:0}.profile-info h2{font-size:1.2rem}.profile-stack{grid-column:1/-1;margin-top:0}.metrics{grid-template-columns:1fr 1fr}.metrics>div{padding:14px 12px}.metrics>div:first-child,.metrics>div:nth-child(3){padding-left:0}.metrics>div:nth-child(2){border-right:0}.metrics>div:nth-child(-n+2){border-bottom:1px solid var(--line)}.skills-grid,.education-grid{grid-template-columns:1fr}.domain-section{padding:15px}.domain-title{gap:10px}.domain-number{padding:8px}.timeline-entry{gap:12px}.site-footer{flex-wrap:wrap;gap:12px}.contact-section{gap:25px}.site-header{padding:17px 0}.nav-resume{padding:8px 10px;font-size:.8rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Featured engineering case studies */
+.flagship-heading{margin:5px 0 17px}
+.flagship-heading h3{font-size:clamp(1.45rem,2.8vw,2.05rem);font-weight:750;letter-spacing:-.04em;margin-top:7px}
+.flagship-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.flagship-card{background:linear-gradient(145deg,#172b3e,#101e2e);border:1px solid #3b5b6e;border-radius:var(--radius);padding:clamp(21px,3vw,34px);display:flex;flex-direction:column;min-width:0;scroll-margin-top:30px}
+.flagship-card h4{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:750;letter-spacing:-.035em;line-height:1.25;margin:11px 0 18px}
+.flagship-proof{background:#0b1b2a;border:1px solid #365b54;border-radius:12px;padding:17px;margin:0 0 22px}
+.flagship-proof strong{display:block;color:var(--accent);font-size:clamp(1.45rem,3vw,2rem);font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.flagship-proof span{display:block;color:var(--muted);font-size:.85rem;margin-top:4px}
+.case-study-details{display:grid;gap:17px;margin:0 0 22px}
+.case-study-details dt{font-size:.82rem;letter-spacing:.055em;text-transform:uppercase;color:var(--accent-soft);font-weight:700;margin-bottom:5px}
+.case-study-details dd{color:var(--soft);font-size:.96rem;line-height:1.7;margin:0}
+.flagship-card .impact{border-color:#3b5b6e}
+.more-work{margin-top:48px}
+.project-detail strong{color:var(--soft);font-weight:600}
+@media(max-width:760px){.flagship-grid{grid-template-columns:1fr}.flagship-card{padding:20px}.more-work{margin-top:35px}}

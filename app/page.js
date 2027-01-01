@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { personalData } from "@/utils/data/personal-data";
-import { domains, experience, skillGroups } from "@/utils/data/portfolio-profile";
+import { domains, experience, skillGroups, flagshipProjects, additionalDomains } from "@/utils/data/portfolio-profile";
 import ContactForm from "./components/homepage/contact/contact-form";
 import "./css/portfolio.css";
 
@@ -56,18 +56,42 @@ export default function Home() {
         <div><strong>6 channels</strong><span>Omnichannel delivery</span></div>
       </section>
       <section id="projects" className="page-section">
-        <SectionHeading label="01 / Domain expertise" title="Real work across industries" description="A selection of projects grouped by the business domains they serve. Explore the problems I solved, the systems I built and the technologies behind them."/>
+        <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare, finance, automotive and logistics, with applied AI as a cross-domain engineering capability."/>
         <nav aria-label="Jump to a domain" className="domain-nav">{domains.map(d => <a key={d.id} href={"#" + d.id}>{d.name} <span aria-hidden="true">↘</span></a>)}</nav>
-        <div className="domain-list">{domains.map(domain => (
+        <div className="flagship-heading">
+          <p className="eyebrow">Featured case studies</p>
+          <h3>Two platforms. Real business outcomes.</h3>
+        </div>
+        <div className="flagship-grid">
+          {flagshipProjects.map(project => (
+            <article className="flagship-card" id={project.domainId} key={project.name}>
+              <p className="eyebrow">{project.domain} · {project.subtitle}</p>
+              <h4>{project.name}</h4>
+              <div className="flagship-proof"><strong>{project.proof}</strong><span>{project.domainId === "healthcare" ? "4+ years of healthcare software experience" : "Manual accounting effort"}</span></div>
+              <dl className="case-study-details">
+                <div><dt>Business challenge</dt><dd>{project.context}</dd></div>
+                <div><dt>My contribution</dt><dd>{project.summary}</dd></div>
+                <div><dt>Architecture & integrations</dt><dd>{project.details}</dd></div>
+              </dl>
+              <div className="impact"><span>BUSINESS OUTCOME</span><p>{project.result}</p></div>
+              <ul className="tag-list" aria-label="Technology stack">{project.tags.map(tag => <li key={tag}>{tag}</li>)}</ul>
+            </article>
+          ))}
+        </div>
+        <div className="flagship-heading more-work">
+          <p className="eyebrow">Selected projects</p>
+          <h3>More systems I have built</h3>
+        </div>
+        <div className="domain-list">{additionalDomains.map(domain => (
           <section className="domain-section" id={domain.id} key={domain.id}>
-            <div className="domain-title"><span className="domain-number">{domain.number}</span><div><p className="eyebrow">{domain.subtitle}</p><h3>{domain.name}</h3><p>{domain.description}</p></div></div>
+            <div className="domain-title"><div><p className="eyebrow">{domain.subtitle}</p><h3>{domain.id === "healthcare-additional" ? "Healthcare & laboratory systems" : domain.name}</h3><p>{domain.description}</p></div></div>
             <div className="project-grid">{domain.projects.map(project => (
               <article className="project-card" key={project.name}>
                 <h4>{project.name}</h4>
                 {project.metric && <div className="project-metric">{project.metric}</div>}
                 <p>{project.summary}</p>
-                <p className="project-detail">{project.details}</p>
-                <div className="impact"><span>BUSINESS VALUE</span><p>{project.result}</p></div>
+                <p className="project-detail"><strong>Implementation: </strong>{project.details}</p>
+                <div className="impact"><span>BUSINESS OUTCOME</span><p>{project.result}</p></div>
                 <ul className="tag-list" aria-label="Technology stack">{project.tags.map(t => <li key={t}>{t}</li>)}</ul>
                 {project.code && <External href={project.code} className="project-link">View project source</External>}
               </article>
