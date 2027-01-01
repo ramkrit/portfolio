@@ -56,7 +56,7 @@ function ContactForm() {
     <div>
       <p className="font-medium mb-5 text-[#65e4c1] text-xl uppercase">Send a message</p>
       <div className="max-w-3xl text-white rounded-lg border border-[#464c6a] p-3 lg:p-5">
-        <p className="text-sm text-[#d3d8e8]">{"If you have any questions or concerns, please don't hesitate to contact me. I am open to any work opportunities that align with my skills and interests."}</p>
+        <p className="text-sm text-[#d3d8e8]">{"Have a technical question or a professional inquiry? Feel free to send a message."}</p>
         <div className="mt-6 flex flex-col gap-4">
           <div className="flex flex-col gap-2">
             <label htmlFor="contact-name" className="text-base">Your name </label>

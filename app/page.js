@@ -35,7 +35,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema).replace(/</g, "\\u003c") }} />
       <section id="about" className="hero-layout">
         <div>
-          <p className="eyebrow"><span className="status-dot"/> Open to senior engineering opportunities</p>
+          <p className="eyebrow">Engineering portfolio · Delhi, India</p>
           <h1>Ramkrit<span className="accent">.</span></h1>
           <p className="hero-title">Senior Software Engineer</p>
           <p className="hero-specialty">Backend systems · Full stack · Applied AI</p>
@@ -45,7 +45,7 @@ export default function Home() {
         </div>
         <aside className="profile-panel" aria-label="Professional profile snapshot">
           <div className="profile-image"><Image src={personalData.profile} alt="Ramkrit" width={290} height={290} priority /></div>
-          <div className="profile-info"><p className="eyebrow">Based in Delhi, India</p><h2>Engineering for scale.</h2><p>Open to India-wide and remote opportunities.</p></div>
+          <div className="profile-info"><p className="eyebrow">Based in Delhi, India</p><h2>Engineering for scale.</h2><p>Building reliable digital platforms across business domains.</p></div>
           <div className="profile-stack"><span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>React</span><span>AWS</span><span>AI agents</span></div>
         </aside>
       </section>
@@ -110,7 +110,7 @@ export default function Home() {
         <div className="education-grid"><article className="skill-card"><p className="eyebrow">2025 – Present</p><h3>Master of Computer Applications</h3><p>Indira Gandhi National Open University (IGNOU)</p></article><article className="skill-card"><p className="eyebrow">2020 – 2023</p><h3>Bachelor of Computer Applications</h3><p>IGNOU · First Division</p></article><article className="skill-card"><p className="eyebrow">Udemy</p><h3>AI Engineer Core Track</h3><p>LLM Engineering, RAG, QLoRA &amp; Agents</p></article></div>
       </section>
       <section id="contact" className="page-section contact-section">
-        <div><SectionHeading label="05 / Contact" title="Let's build something useful." description="I’m interested in senior backend, full-stack and applied AI engineering roles."/>
+        <div><SectionHeading label="05 / Contact" title="Let's build something useful." description="For technical discussions, professional inquiries or collaboration, get in touch."/>
         <div className="contact-links"><a href={"mailto:" + personalData.email}>{personalData.email}</a><a href={"tel:" + personalData.phone.replace(/\s/g, "")}>{personalData.phone}</a><span>{personalData.address}</span></div>
         <div className="social-row"><External href={personalData.github}>GitHub</External><External href={personalData.linkedIn}>LinkedIn</External><External href={personalData.resume}>Résumé</External></div></div>
         <ContactForm/>
