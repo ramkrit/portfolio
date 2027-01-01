@@ -110,3 +110,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .project-visual figcaption{font-size:.83rem;color:var(--muted);line-height:1.5;margin-top:9px}
 .project-card.has-visual .impact{margin-top:5px}
 @media(max-width:640px){.project-card.has-visual{grid-column:auto}.project-visual{margin:8px 0 16px}.project-visual a{border-radius:8px}}
+
+/* Final responsive polish and keyboard-accessible back-to-top control */
+.scroll-top{position:fixed;right:20px;bottom:20px;z-index:40;display:grid;place-items:center;width:44px;height:44px;border:1px solid #47716a;border-radius:50%;background:#142b36;color:var(--accent);box-shadow:0 5px 18px #0004;cursor:pointer;transition:background .2s,color .2s}
+.scroll-top:hover{background:var(--accent);color:#09251f}
+@media(max-width:640px){.hero-layout{padding:24px 0;gap:19px}.hero-layout h1{margin:16px 0 3px}.hero-description{font-size:.98rem;line-height:1.6;margin-top:14px}.actions,.social-row{gap:10px;margin-top:19px}.primary-button,.secondary-button{padding:11px 13px;font-size:.85rem}.site-navigation{gap:8px 13px}.scroll-top{right:12px;bottom:12px;width:42px;height:42px}.project-visual figcaption{font-size:.8rem}}

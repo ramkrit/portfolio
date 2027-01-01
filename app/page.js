@@ -38,9 +38,9 @@ export default function Home() {
       <section id="about" className="hero-layout">
         <div>
           <p className="eyebrow">Engineering portfolio · Delhi, India</p>
-          <h1>Ramkrit<span className="accent">.</span><span className="hero-title">Senior Software Engineer</span></h1>
+          <h1>Ramkrit<span className="accent">.</span>{" "}<span className="hero-title">Senior Software Engineer</span></h1>
           <p className="hero-specialty">Backend systems · Full stack · Applied AI</p>
-          <p className="hero-description">With 5+ years of experience, I build scalable SaaS platforms, event-driven microservices and AI-powered workflows that solve real business problems. From NHS healthcare SaaS to automotive commerce and financial automation, I bring deep backend engineering and end-to-end delivery.</p>
+          <p className="hero-description">With 5+ years of experience, I build scalable SaaS platforms, event-driven microservices and intelligent business workflows across healthcare, finance, automotive and industrial systems.</p>
           <div className="actions"><a className="primary-button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><External className="secondary-button" href={personalData.resume}>View Resume</External></div>
           <div className="social-row"><External href={personalData.github}>GitHub</External><External href={personalData.linkedIn}>LinkedIn</External><a href={"mailto:" + personalData.email}>Email <span aria-hidden="true">↗</span></a></div>
         </div>
@@ -89,7 +89,7 @@ export default function Home() {
                   <a href={project.visual.src} target="_blank" rel="noopener noreferrer" aria-label={"Open full-size " + project.name + " illustrative mockup"}>
                     <Image src={project.visual.src} alt={project.visual.alt} width={project.visual.width} height={project.visual.height} sizes="(max-width: 640px) 90vw, (max-width: 1280px) 85vw, 1120px" />
                   </a>
-                  <figcaption>Representative UI mockup · Illustrative concept, not an actual product screenshot. All example data is fictitious.</figcaption>
+                  <figcaption>Representative UI mockup · Illustrative concept, not an actual product screenshot. All example data is fictitious. Open the image to view full size.</figcaption>
                 </figure>}
                 <p className="project-detail"><strong>Implementation: </strong>{project.details}</p>
                 <div className="impact"><span>BUSINESS OUTCOME</span><p>{project.result}</p></div>
