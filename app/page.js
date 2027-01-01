@@ -12,9 +12,27 @@ function SectionHeading({ label, title, description }) {
   return <header className="section-heading"><p className="eyebrow">{label}</p><h2>{title}</h2>{description && <p className="lede">{description}</p>}</header>;
 }
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: personalData.name,
+  url: "https://ramkrit.in",
+  image: "https://ramkrit.in/ramkrit.png",
+  jobTitle: "Senior Software Engineer",
+  sameAs: [personalData.github, personalData.linkedIn],
+  knowsAbout: [
+    "Node.js", "NestJS", "TypeScript", "React.js", "Next.js",
+    "Microservices", "Event-driven Architecture", "AWS", "Azure",
+    "Generative AI", "AI Agents", "RAG", "Healthcare SaaS",
+    "NHS workforce management", "Finance and ERP integration",
+    "Automotive software", "Real-time logistics tracking",
+  ],
+};
+
 export default function Home() {
   return (
     <div className="portfolio">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema).replace(/</g, "\\u003c") }} />
       <section id="about" className="hero-layout">
         <div>
           <p className="eyebrow"><span className="status-dot"/> Open to senior engineering opportunities</p>

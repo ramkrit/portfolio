@@ -12,6 +12,7 @@ export const metadata = {
   title: "Ramkrit | Senior Software Engineer · Backend, Full Stack & AI",
   metadataBase: new URL("https://ramkrit.in"),
   alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   description:
     "Senior Software Engineer with 5+ years of experience in Node.js, NestJS, TypeScript, MERN, microservices, finance ERP, NHS healthcare SaaS, and AI agents. Explore projects, experience and technical skills.",
   openGraph: {
@@ -20,6 +21,14 @@ export const metadata = {
     url: "https://ramkrit.in",
     siteName: "Ramkrit",
     type: "website",
+    locale: "en_IN",
+    images: [{ url: "/ramkrit.png", alt: "Ramkrit — Senior Software Engineer" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Ramkrit | Senior Software Engineer",
+    description: "Backend architecture, full-stack platforms and applied AI.",
+    images: ["/ramkrit.png"],
   },
 };
 
@@ -36,7 +45,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <Analytics />
       </body>
-      <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM} />
+      {process.env.NEXT_PUBLIC_GTM && <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM} />}
     </html>
   );
 }
