@@ -40,7 +40,7 @@ export default function Home() {
           <p className="hero-title">Senior Software Engineer</p>
           <p className="hero-specialty">Backend systems · Full stack · Applied AI</p>
           <p className="hero-description">With 5+ years of experience, I build scalable SaaS platforms, event-driven microservices and AI-powered workflows that solve real business problems. From NHS healthcare SaaS to automotive commerce and financial automation, I bring deep backend engineering and end-to-end delivery.</p>
-          <div className="actions"><a className="primary-button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><External className="secondary-button" href={personalData.resume}>View résumé</External></div>
+          <div className="actions"><a className="primary-button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><External className="secondary-button" href={personalData.resume}>View Resume</External></div>
           <div className="social-row"><External href={personalData.github}>GitHub</External><External href={personalData.linkedIn}>LinkedIn</External><a href={"mailto:" + personalData.email}>Email <span aria-hidden="true">↗</span></a></div>
         </div>
         <aside className="profile-panel" aria-label="Professional profile snapshot">
@@ -108,7 +108,7 @@ export default function Home() {
       <section id="contact" className="page-section contact-section">
         <div><SectionHeading label="05 / Contact" title="Let's build something useful." description="For technical discussions, professional inquiries or collaboration, get in touch."/>
         <div className="contact-links"><a href={"mailto:" + personalData.email}>{personalData.email}</a><a href={"tel:" + personalData.phone.replace(/\s/g, "")}>{personalData.phone}</a><span>{personalData.address}</span></div>
-        <div className="social-row"><External href={personalData.github}>GitHub</External><External href={personalData.linkedIn}>LinkedIn</External><External href={personalData.resume}>Résumé</External></div></div>
+        <div className="social-row"><External href={personalData.github}>GitHub</External><External href={personalData.linkedIn}>LinkedIn</External><External href={personalData.resume}>Resume</External></div></div>
         <ContactForm/>
       </section>
     </div>
