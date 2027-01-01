@@ -1,6 +1,5 @@
 import { GoogleTagManager } from "@next/third-parties/google";
 import { Analytics } from "@vercel/analytics/next";
-import { Inter } from "next/font/google";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import Footer from "./components/footer";
@@ -8,20 +7,37 @@ import ScrollToTop from "./components/helper/scroll-to-top";
 import Navbar from "./components/navbar";
 import "./css/card.scss";
 import "./css/globals.scss";
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Portfolio of Ramkrit - Full Stack Software Engineer",
+  title: "Ramkrit | Senior Software Engineer · Backend, Full Stack & AI",
+  metadataBase: new URL("https://ramkrit.in"),
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   description:
-    "Portfolio of Ramkrit, a Full Stack Software Engineer (backend-heavy) with 5+ years of experience building scalable microservices and event-driven systems using NestJS, Node.js, Kafka, Redis, MySQL, and cloud platforms (AWS / Azure), and the React.js / Next.js frontends on top. Open to full-stack and backend opportunities.",
+    "Senior Software Engineer with 5+ years of experience in Node.js, NestJS, TypeScript, MERN, microservices, finance ERP, NHS healthcare SaaS, industrial laboratory systems, and AI agents. Explore projects, experience and technical skills.",
+  openGraph: {
+    title: "Ramkrit | Senior Software Engineer",
+    description: "Backend systems, full-stack development and applied AI across healthcare, finance, automotive and FMCG quality testing.",
+    url: "https://ramkrit.in",
+    siteName: "Ramkrit",
+    type: "website",
+    locale: "en_IN",
+    images: [{ url: "/ramkrit.png", alt: "Ramkrit — Senior Software Engineer" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Ramkrit | Senior Software Engineer",
+    description: "Backend architecture, full-stack platforms and applied AI.",
+    images: ["/ramkrit.png"],
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body>
         <ToastContainer />
-        <main className="min-h-screen relative mx-auto px-6 sm:px-12 lg:max-w-[70rem] xl:max-w-[76rem] 2xl:max-w-[92rem] text-white">
+        <main className="min-h-screen relative mx-auto px-6 sm:px-10 lg:max-w-[82rem] text-white">
           <Navbar />
           {children}
           <ScrollToTop />
@@ -29,7 +45,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <Analytics />
       </body>
-      <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM} />
+      {process.env.NEXT_PUBLIC_GTM && <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM} />}
     </html>
   );
 }

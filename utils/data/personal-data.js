@@ -2,7 +2,7 @@ export const personalData = {
   name: "Ramkrit",
   profile: '/ramkrit.png',
   designation: "Full Stack Software Engineer",
-  description: "My name is Ramkrit. I am a Full Stack Software Engineer (backend-heavy) with 5+ years of professional experience building scalable microservices and event-driven systems using NestJS, Node.js, Kafka, Redis, and cloud-based architectures, and shipping the React.js / Next.js frontends that sit on top of them. I have a proven track record in modernizing legacy applications, delivering end-to-end module ownership, and integrating complex third-party platforms across healthcare, logistics, and e-commerce domains. I love turning monoliths into clean, distributed systems and shipping features that move the needle for the business. I am currently open to opportunities where I can keep building robust full-stack platforms with a strong backend core.",
+  description: "My name is Ramkrit. I am a Full Stack Software Engineer (backend-heavy) with 5+ years of professional experience building scalable microservices and event-driven systems using NestJS, Node.js, Kafka, Redis, and cloud-based architectures, and shipping the React.js / Next.js frontends that sit on top of them. I have a proven track record in modernizing legacy applications, delivering end-to-end module ownership, and integrating complex third-party platforms across healthcare, logistics, and e-commerce domains. I love turning monoliths into clean, distributed systems and shipping features that move the needle for the business.",
   email: 'rkrit851@gmail.com',
   phone: '+91 9818322703',
   address: 'Delhi, India',
@@ -13,5 +13,5 @@ export const personalData = {
   stackOverflow: '',
   leetcode: "",
   devUsername: "",
-  resume: "https://drive.google.com/file/d/11niR1bxBZdy9WaKnryo0dTUWP60Y8uA7/view?usp=sharing"
+  resume: "https://drive.google.com/file/d/1fnZMt8U_fS7ZlM9mBGN5y3bZrMAeX6-Q/view?usp=sharing"
 }
