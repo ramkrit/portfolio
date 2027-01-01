@@ -39,7 +39,7 @@ export default function Home() {
           <h1>Ramkrit<span className="accent">.</span></h1>
           <p className="hero-title">Senior Software Engineer</p>
           <p className="hero-specialty">Backend systems · Full stack · Applied AI</p>
-          <p className="hero-description">I build scalable SaaS platforms, event-driven microservices and AI-powered workflows that solve real business problems. From NHS healthcare SaaS to automotive commerce and financial automation, I bring deep backend engineering and end-to-end delivery.</p>
+          <p className="hero-description">With 5+ years of experience, I build scalable SaaS platforms, event-driven microservices and AI-powered workflows that solve real business problems. From NHS healthcare SaaS to automotive commerce and financial automation, I bring deep backend engineering and end-to-end delivery.</p>
           <div className="actions"><a className="primary-button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><External className="secondary-button" href={personalData.resume}>View résumé</External></div>
           <div className="social-row"><External href={personalData.github}>GitHub</External><External href={personalData.linkedIn}>LinkedIn</External><a href={"mailto:" + personalData.email}>Email <span aria-hidden="true">↗</span></a></div>
         </div>
@@ -48,10 +48,6 @@ export default function Home() {
           <div className="profile-info"><p className="eyebrow">Based in Delhi, India</p><h2>Engineering for scale.</h2><p>Building reliable digital platforms across business domains.</p></div>
           <div className="profile-stack"><span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>React</span><span>AWS</span><span>AI agents</span></div>
         </aside>
-      </section>
-      <section aria-label="Engineering experience highlights" className="metrics">
-        <div><strong>5+ years</strong><span>Professional engineering</span></div>
-        <div><strong>4+ years</strong><span>Healthcare software experience</span></div>
       </section>
       <section id="projects" className="page-section">
         <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare, finance, automotive and logistics, with applied AI as a cross-domain engineering capability."/>
