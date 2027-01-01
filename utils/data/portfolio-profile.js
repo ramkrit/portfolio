@@ -1,0 +1,45 @@
+export const domains = [
+  { id: "healthcare", number: "01", name: "Healthcare & workforce", subtitle: "UK NHS SaaS · Acetech", description: "Enterprise workforce scheduling, NHS data integration, employee operations, and laboratory workflows.", projects: [
+    {name: "NHS E-Rostering & Workforce Management", summary: "Architected a SaaS platform for UK NHS hospitals, automating shift scheduling and workforce management with Electronic Staff Record (ESR) integration.", details: "Delivered configurable leave workflows, job planning, payroll, employee relations, document management and bidirectional NHS data pipelines. Integrated BambooHR, DocuSign, Outlook Calendar and Azure Active Directory SSO.", tags: ["Node.js", "Express.js", "MySQL", "AWS", "Azure AD", "REST APIs"], result: "Automated workforce operations and connected external NHS systems."},
+    {name: "Laboratory Management System", summary: "Developed a microservices-based platform for laboratory operations, with a dedicated IAM service and specimen tracking service.", details: "Designed report-request lifecycle workflows; implemented live courier tracking and delivery ETA estimation using Azure Table Storage.", tags: ["NestJS", "React.js", "MySQL", "Azure Table Storage", "Microservices"], result: "Digital request lifecycle and real-time specimen visibility."},
+  ]},
+  { id: "finance", number: "02", name: "Finance & ERP", subtitle: "Financial workflow automation · TyrePlex", description: "Accounting integrations, reconciliation, purchasing and financial operations across enterprise workflows.", projects: [
+    {name: "Zoho Books & ERP Integration", summary: "Integrated Zoho Books with the internal ERP through bidirectional synchronization of invoices, purchase bills, credit notes, bank transactions, customers and vendors.", details: "Automated accounting and reconciliation workflows, including debit notes, purchases, inventory and stock-audit processes.", tags: ["NestJS", "TypeScript", "Zoho Books API", "ERP", "Reconciliation"], result: "Approximately 90% reduction in manual accounting effort.", metric: "~90%"},
+  ]},
+  { id: "automotive", number: "03", name: "Automotive & commerce", subtitle: "Dealer SaaS · TyrePlex", description: "Modernization of dealer platforms, transactional workflows and event-driven communication services.", projects: [
+    {name: "Dealer SaaS Modernization", summary: "Migrated business workflows from a legacy PHP monolith to distributed NestJS microservices on AWS, with a Next.js frontend.", details: "Built event-driven services using RabbitMQ and relational/document databases, and contributed to architecture reviews and engineering standards.", tags: ["NestJS", "Next.js", "AWS", "RabbitMQ", "MySQL", "MongoDB", "Redis"], result: "Modernized core dealer workflows into independently organized services."},
+    {name: "Omnichannel Notification Microservice", summary: "Architected an event-driven notification service supporting scheduled campaigns and recipient-level delivery tracking.", details: "Used BullMQ and Redis to support email, SMS, WhatsApp, app push, web push and voice delivery.", tags: ["NestJS", "BullMQ", "Redis", "Event-driven systems"], result: "One delivery service across six channels.", metric: "6 channels"},
+  ]},
+  { id: "ai", number: "04", name: "AI & automation", subtitle: "Conversational systems · TyrePlex", description: "Real-time voice, LLM-powered workflows, RAG and secure tool-enabled business automation.", projects: [
+    {name: "Real-time AI Voice Agent", summary: "Engineered a real-time AI Voice Agent integrating Plivo telephony with Gemini Live API over WebSockets.", details: "Enabled bidirectional audio streaming and location-based routing to dealer stores.", tags: ["Gemini Live API", "Plivo", "WebSockets", "Node.js", "AI Agents"], result: "Voice-driven conversations and location-based call routing."},
+    {name: "Enterprise Generative AI Assistant", summary: "Implemented an internal assistant using AWS Bedrock, LLM tool calling and guardrails.", details: "Enabled employees to execute authorized business operations through natural language, with permissions applied to available business actions.", tags: ["AWS Bedrock", "Tool Calling", "LLM Guardrails", "Generative AI"], result: "Natural-language access to authorized business workflows."},
+    {name: "WhatsApp Workflow & Quotation Automation", summary: "Built visual workflows and an execution engine for event triggers, conditional branching, variables, AI intent classification and webhooks.", details: "Developed conversational dealer quotation workflows, role-based access, centralized WhatsApp inbox and Meta template management.", tags: ["NestJS", "Meta APIs", "Webhooks", "AI Agents", "RBAC"], result: "Automated lead, ticket and quotation workflows."},
+    {name: "WA Support AI · RAG assistant", summary: "Built a WhatsApp support assistant that retrieves business knowledge through semantic vector search and generates context-aware responses.", details: "LangChain orchestration, OpenAI generation and MongoDB Atlas Vector Search.", tags: ["LangChain", "OpenAI API", "RAG", "MongoDB Atlas", "Docker"], result: "Grounded responses from business knowledge.", code: "https://github.com/ramkrit/wa-support-ai"},
+  ]},
+  { id: "logistics", number: "05", name: "Logistics & tracking", subtitle: "Operational visibility · Acetech", description: "Operational workflows and live movement tracking for healthcare logistics.", projects: [
+    {name: "Real-time Specimen Tracking", summary: "Implemented live courier location tracking to monitor specimen movement and estimate delivery arrival times.", details: "Persisted location updates, tracking events and specimen delivery lifecycle data in Azure Table Storage.", tags: ["NestJS", "Azure Table Storage", "Real-time tracking", "REST APIs"], result: "Improved visibility into specimen movement and delivery status."},
+  ]},
+];
+
+export const experience = [
+  { company: "TyrePlex Technologies and Commerce Pvt. Ltd.", title: "Software Engineer", dates: "Oct 2025 – Present", location: "Gurugram, India", focus: "Automotive SaaS · Finance/ERP · Conversational AI", bullets: [
+    "Migrated legacy PHP business workflows to NestJS microservices on AWS.",
+    "Engineered real-time voice AI, WhatsApp automation and an internal AWS Bedrock assistant.",
+    "Integrated Zoho Books with ERP, reducing manual accounting effort by approximately 90%.",
+    "Architected six-channel notification delivery, mentored junior engineers and conducted code reviews."
+  ]},
+  { company: "Acetech Information Systems Pvt. Ltd.", title: "Senior Software Developer", dates: "Jul 2021 – Sep 2025", location: "Delhi, India", focus: "Healthcare SaaS · NHS workforce · Laboratory management", bullets: [
+    "Architected e-Rostering SaaS for UK NHS hospitals, including ESR data integration and automated scheduling.",
+    "Delivered enterprise leave, payroll, employee relations, document management and job planning modules.",
+    "Integrated BambooHR, DocuSign, Outlook Calendar and Azure AD SSO.",
+    "Developed laboratory microservices, IAM, report-request workflows and real-time specimen tracking."
+  ]},
+];
+
+export const skillGroups = [
+  {name: "Backend & APIs", values: ["Node.js", "NestJS", "Express.js", "TypeScript", "JavaScript", "REST APIs", "WebSockets", "Webhooks", "PHP"]},
+  {name: "Frontend & full stack", values: ["React.js", "Next.js", "MERN Stack"]},
+  {name: "Data & distributed systems", values: ["MySQL", "MongoDB", "Redis", "Apache Kafka", "RabbitMQ", "BullMQ", "Microservices", "Event-driven architecture"]},
+  {name: "AI & LLM engineering", values: ["AWS Bedrock", "Gemini Live API", "OpenAI API", "LangChain", "RAG", "AI Agents", "Tool Calling", "Vector Search", "LLM Guardrails"]},
+  {name: "Cloud & DevOps", values: ["AWS", "Azure", "Docker", "Git", "Bitbucket"]},
+];
