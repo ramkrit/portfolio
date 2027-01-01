@@ -26,8 +26,8 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,syste
 .secondary-button:hover{border-color:var(--accent);color:var(--accent)}
 .social-row a,.project-link{color:var(--accent-soft);font-size:.91rem;font-weight:600;transition:color .2s}
 .profile-panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,#142638,#0e1928);overflow:hidden;padding:24px}
-.profile-image{aspect-ratio:1.35;overflow:hidden;border-radius:12px;background:#152d40}
-.profile-image img{height:100%;width:100%;object-fit:cover;object-position:center 32%}
+.profile-image{aspect-ratio:1;width:100%;max-width:290px;margin-inline:auto;overflow:hidden;border-radius:12px;background:#152d40}
+.profile-image img{display:block;height:100%;width:100%;object-fit:contain;object-position:center}
 .profile-info{margin-top:20px}
 .profile-info h2{margin-top:8px;font-size:1.6rem;font-weight:700;letter-spacing:-.04em}
 .profile-info p:not(.eyebrow){color:var(--muted);line-height:1.6;margin-top:7px;font-size:.92rem}
