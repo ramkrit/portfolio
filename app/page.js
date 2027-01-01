@@ -13,31 +13,32 @@ function SectionHeading({ label, title, description }) {
 }
 
 const personSchema = {
-  "@context": "https://schema.org",
   "@type": "Person",
   name: personalData.name,
   url: "https://ramkrit.in",
   image: "https://ramkrit.in/ramkrit.png",
   jobTitle: "Senior Software Engineer",
+  description: "Backend and full-stack engineer with 5+ years of experience across healthcare workforce SaaS, finance and ERP, automotive commerce, industrial laboratory systems and applied AI.",
   sameAs: [personalData.github, personalData.linkedIn],
   knowsAbout: [
     "Node.js", "NestJS", "TypeScript", "React.js", "Next.js",
     "Microservices", "Event-driven Architecture", "AWS", "Azure",
-    "Generative AI", "AI Agents", "RAG", "Healthcare SaaS",
+    "Generative AI", "AI Agents", "RAG", "WhatsApp Business Automation", "Workflow Orchestration", "Healthcare SaaS",
     "NHS workforce management", "Finance and ERP integration",
     "Automotive software", "Industrial Laboratory Management", "FMCG Quality Testing", "Real-time specimen tracking",
   ],
 };
 
+const profilePageSchema = { "@context": "https://schema.org", "@type": "ProfilePage", url: "https://ramkrit.in/", mainEntity: personSchema };
+
 export default function Home() {
   return (
     <div className="portfolio">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageSchema).replace(/</g, "\\u003c") }} />
       <section id="about" className="hero-layout">
         <div>
           <p className="eyebrow">Engineering portfolio · Delhi, India</p>
-          <h1>Ramkrit<span className="accent">.</span></h1>
-          <p className="hero-title">Senior Software Engineer</p>
+          <h1>Ramkrit<span className="accent">.</span><span className="hero-title">Senior Software Engineer</span></h1>
           <p className="hero-specialty">Backend systems · Full stack · Applied AI</p>
           <p className="hero-description">With 5+ years of experience, I build scalable SaaS platforms, event-driven microservices and AI-powered workflows that solve real business problems. From NHS healthcare SaaS to automotive commerce and financial automation, I bring deep backend engineering and end-to-end delivery.</p>
           <div className="actions"><a className="primary-button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><External className="secondary-button" href={personalData.resume}>View Resume</External></div>
@@ -80,10 +81,16 @@ export default function Home() {
           <section className="domain-section" id={domain.id} key={domain.id}>
             <div className="domain-title"><div><p className="eyebrow">{domain.subtitle}</p><h3>{domain.name}</h3><p>{domain.description}</p></div></div>
             <div className="project-grid">{domain.projects.map(project => (
-              <article className="project-card" key={project.name}>
+              <article className={project.visual ? "project-card has-visual" : "project-card"} key={project.name}>
                 <h4>{project.name}</h4>
                 {project.metric && <div className="project-metric">{project.metric}</div>}
                 <p>{project.summary}</p>
+                {project.visual && <figure className="project-visual">
+                  <a href={project.visual.src} target="_blank" rel="noopener noreferrer" aria-label={"Open full-size " + project.name + " illustrative mockup"}>
+                    <Image src={project.visual.src} alt={project.visual.alt} width={project.visual.width} height={project.visual.height} sizes="(max-width: 640px) 90vw, (max-width: 1280px) 85vw, 1120px" />
+                  </a>
+                  <figcaption>Representative UI mockup · Illustrative concept, not an actual product screenshot. All example data is fictitious.</figcaption>
+                </figure>}
                 <p className="project-detail"><strong>Implementation: </strong>{project.details}</p>
                 <div className="impact"><span>BUSINESS OUTCOME</span><p>{project.result}</p></div>
                 <ul className="tag-list" aria-label="Technology stack">{project.tags.map(t => <li key={t}>{t}</li>)}</ul>

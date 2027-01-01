@@ -100,3 +100,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .more-work{margin-top:48px}
 .project-detail strong{color:var(--soft);font-weight:600}
 @media(max-width:760px){.flagship-grid{grid-template-columns:1fr}.flagship-card{padding:20px}.more-work{margin-top:35px}}
+
+/* Portfolio concept visuals: preserve legibility at all viewport sizes. */
+.hero-title{display:block;margin-top:5px}
+.project-card.has-visual{grid-column:1/-1}
+.project-visual{width:100%;margin:12px 0 20px}
+.project-visual a{display:block;border:1px solid #3b5065;border-radius:12px;overflow:hidden;background:#edf2f5}
+.project-visual img{display:block;width:100%;height:auto;object-fit:contain}
+.project-visual figcaption{font-size:.83rem;color:var(--muted);line-height:1.5;margin-top:9px}
+.project-card.has-visual .impact{margin-top:5px}
+@media(max-width:640px){.project-card.has-visual{grid-column:auto}.project-visual{margin:8px 0 16px}.project-visual a{border-radius:8px}}
