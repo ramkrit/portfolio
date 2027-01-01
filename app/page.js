@@ -52,8 +52,6 @@ export default function Home() {
       <section aria-label="Engineering experience highlights" className="metrics">
         <div><strong>5+ years</strong><span>Professional engineering</span></div>
         <div><strong>4+ years</strong><span>Healthcare software experience</span></div>
-        <div><strong>~90%</strong><span>Less manual accounting effort</span></div>
-        <div><strong>6 channels</strong><span>Omnichannel delivery</span></div>
       </section>
       <section id="projects" className="page-section">
         <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare, finance, automotive and logistics, with applied AI as a cross-domain engineering capability."/>
