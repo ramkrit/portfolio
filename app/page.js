@@ -25,7 +25,7 @@ const personSchema = {
     "Microservices", "Event-driven Architecture", "AWS", "Azure",
     "Generative AI", "AI Agents", "RAG", "Healthcare SaaS",
     "NHS workforce management", "Finance and ERP integration",
-    "Automotive software", "Laboratory Management Systems", "Real-time specimen tracking",
+    "Automotive software", "Industrial Laboratory Management", "FMCG Quality Testing", "Real-time specimen tracking",
   ],
 };
 
@@ -50,7 +50,7 @@ export default function Home() {
         </aside>
       </section>
       <section id="projects" className="page-section">
-        <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare workforce management, finance, automotive and laboratory systems, with applied AI as a cross-domain engineering capability."/>
+        <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare workforce management, finance, automotive and industrial/FMCG laboratory systems, with applied AI as a cross-domain engineering capability."/>
         <nav aria-label="Jump to a domain" className="domain-nav">{domains.map(d => <a key={d.id} href={"#" + d.id}>{d.name} <span aria-hidden="true">↘</span></a>)}</nav>
         <div className="flagship-heading">
           <p className="eyebrow">Featured case studies</p>

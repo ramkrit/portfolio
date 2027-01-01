@@ -14,10 +14,10 @@ export const metadata = {
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
   description:
-    "Senior Software Engineer with 5+ years of experience in Node.js, NestJS, TypeScript, MERN, microservices, finance ERP, NHS healthcare SaaS, laboratory systems, and AI agents. Explore projects, experience and technical skills.",
+    "Senior Software Engineer with 5+ years of experience in Node.js, NestJS, TypeScript, MERN, microservices, finance ERP, NHS healthcare SaaS, industrial laboratory systems, and AI agents. Explore projects, experience and technical skills.",
   openGraph: {
     title: "Ramkrit | Senior Software Engineer",
-    description: "Backend systems, full-stack development and applied AI across healthcare, finance, automotive and laboratory systems.",
+    description: "Backend systems, full-stack development and applied AI across healthcare, finance, automotive and FMCG quality testing.",
     url: "https://ramkrit.in",
     siteName: "Ramkrit",
     type: "website",

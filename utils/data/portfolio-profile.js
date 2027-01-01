@@ -16,8 +16,8 @@ export const domains = [
     {name: "Conversational Business Automation Agent", summary: "Built a conversational WhatsApp AI agent to execute business workflows through natural-language interactions, with dealer-level authorization and role-based access controls.", details: "Automated dealer quotation processing as an initial implemented use case: location-based routing, quotation creation, price updates and confirmation.", tags: ["WhatsApp Business API", "AI Agents", "Tool Calling", "RBAC", "Business Automation"], result: "Turns conversations into authorized business actions, with quotation processing as one implemented workflow."},
     {name: "WA Support AI · RAG assistant", summary: "Built a WhatsApp support assistant that retrieves business knowledge through semantic vector search and generates context-aware responses.", details: "LangChain orchestration, OpenAI generation and MongoDB Atlas Vector Search.", tags: ["LangChain", "OpenAI API", "RAG", "MongoDB Atlas", "Docker"], result: "Grounded responses from business knowledge.", code: "https://github.com/ramkrit/wa-support-ai"},
   ]},
-  { id: "laboratory", number: "05", name: "Laboratory systems", subtitle: "Laboratory Management System · Acetech", description: "Laboratory operations, access management, report-request workflows and real-time specimen delivery tracking.", projects: [
-    {name: "Laboratory Management System", summary: "Developed core components of a microservices-based Laboratory Management System with a main backend, dedicated identity and access management (IAM) service and specimen tracking service.", details: "Designed report request generation, status tracking and lifecycle management. Implemented real-time specimen tracking using live courier location data to monitor movement and estimate arrival times, with Azure Table Storage persisting location updates and tracking events.", tags: ["NestJS", "React.js", "MySQL", "Azure Table Storage", "Microservices", "Real-time Tracking"], result: "Unified laboratory report-request workflows, access management and specimen delivery visibility in one system."},
+  { id: "laboratory", number: "05", name: "Industrial & FMCG quality testing", subtitle: "Laboratory Management System · Acetech", description: "Centralized laboratory operations for manufacturing and FMCG raw-material batch quality testing, specimen logistics and reporting.", projects: [
+    {name: "Centralized Laboratory Management System (LMS)", summary: "Developed a microservices-based laboratory management platform for industrial manufacturers and FMCG companies, supporting quality-testing workflows for specimens collected from incoming raw-material batches, such as wheat.", details: "Built core backend, identity and access management (IAM), and report-request lifecycle modules to coordinate specimen testing and reporting of material properties. Implemented real-time specimen delivery tracking using live courier location, ETA estimation and Azure Table Storage to persist tracking events.", tags: ["NestJS", "React.js", "MySQL", "Azure Table Storage", "Microservices", "Quality Testing", "Specimen Tracking"], result: "Centralized raw-material testing requests and report lifecycle management, with visibility into specimen movement and delivery status."},
   ]},
 ];
 
@@ -28,11 +28,11 @@ export const experience = [
     "Integrated Zoho Books with ERP, reducing manual accounting effort by approximately 90%.",
     "Architected six-channel notification delivery, mentored junior engineers and conducted code reviews."
   ]},
-  { company: "Acetech Information Systems Pvt. Ltd.", title: "Senior Software Developer", dates: "Jul 2021 – Sep 2025", location: "Delhi, India", focus: "Healthcare SaaS · NHS workforce · Laboratory management", bullets: [
+  { company: "Acetech Information Systems Pvt. Ltd.", title: "Senior Software Developer", dates: "Jul 2021 – Sep 2025", location: "Delhi, India", focus: "Healthcare SaaS · NHS workforce · Industrial/FMCG laboratory management", bullets: [
     "Architected e-Rostering SaaS for UK NHS hospitals, including ESR data integration and automated scheduling.",
     "Delivered enterprise leave, payroll, employee relations, document management and job planning modules.",
     "Integrated BambooHR, DocuSign, Outlook Calendar and Azure AD SSO.",
-    "Developed laboratory microservices, IAM, report-request workflows and real-time specimen tracking."
+    "Developed an industrial/FMCG laboratory platform, including IAM, report-request workflows and real-time specimen delivery tracking."
   ]},
 ];
 
