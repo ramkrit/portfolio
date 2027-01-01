@@ -25,7 +25,7 @@ const personSchema = {
     "Microservices", "Event-driven Architecture", "AWS", "Azure",
     "Generative AI", "AI Agents", "RAG", "Healthcare SaaS",
     "NHS workforce management", "Finance and ERP integration",
-    "Automotive software", "Real-time logistics tracking",
+    "Automotive software", "Laboratory Management Systems", "Real-time specimen tracking",
   ],
 };
 
@@ -50,7 +50,7 @@ export default function Home() {
         </aside>
       </section>
       <section id="projects" className="page-section">
-        <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare, finance, automotive and logistics, with applied AI as a cross-domain engineering capability."/>
+        <SectionHeading label="01 / Domain expertise" title="Industry expertise & selected projects" description="Production software across healthcare workforce management, finance, automotive and laboratory systems, with applied AI as a cross-domain engineering capability."/>
         <nav aria-label="Jump to a domain" className="domain-nav">{domains.map(d => <a key={d.id} href={"#" + d.id}>{d.name} <span aria-hidden="true">↘</span></a>)}</nav>
         <div className="flagship-heading">
           <p className="eyebrow">Featured case studies</p>
@@ -78,7 +78,7 @@ export default function Home() {
         </div>
         <div className="domain-list">{additionalDomains.map(domain => (
           <section className="domain-section" id={domain.id} key={domain.id}>
-            <div className="domain-title"><div><p className="eyebrow">{domain.subtitle}</p><h3>{domain.id === "healthcare-additional" ? "Healthcare & laboratory systems" : domain.name}</h3><p>{domain.description}</p></div></div>
+            <div className="domain-title"><div><p className="eyebrow">{domain.subtitle}</p><h3>{domain.name}</h3><p>{domain.description}</p></div></div>
             <div className="project-grid">{domain.projects.map(project => (
               <article className="project-card" key={project.name}>
                 <h4>{project.name}</h4>
